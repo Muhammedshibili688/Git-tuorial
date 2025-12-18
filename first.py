@@ -1,2 +1,2 @@
 a = "Welcome to mlops"
-print(a)
+b = "Welcome to mlops training"
